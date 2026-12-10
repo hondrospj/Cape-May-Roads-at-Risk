@@ -1,6 +1,6 @@
 {
   "schema": "roads-at-risk-flood-stats-v2",
-  "generatedAt": "2026-12-10T08:36:00.117Z",
+  "generatedAt": "2026-12-10T14:32:58.022Z",
   "gaugeName": "Cape May Harbor",
   "station": {
     "usgsGaugeId": "01411390",
@@ -137,7 +137,6 @@
     }
   ],
   "dailyPeakNavd88Ft": [
-    -1.13,
     -0.48,
     -0.46,
     -0.31,
@@ -5107,6 +5106,7 @@
     3.08,
     3.08,
     3.08,
+    3.09,
     3.09,
     3.09,
     3.09,
@@ -44725,8 +44725,8 @@
     },
     {
       "date": "2026-12-10",
-      "peakNavd88Ft": -1.13,
-      "peakMllwFt": 1.64,
+      "peakNavd88Ft": 3.09,
+      "peakMllwFt": 5.86,
       "classification": "none"
     }
   ],
@@ -44736,11 +44736,11 @@
     "datum": "NAVD88",
     "units": "ft",
     "timeZone": "America/New_York",
-    "fetchedAtUtc": "2026-12-10T08:36:00.117Z",
-    "latestObservationUtc": "2026-12-10T08:24:00.000Z",
+    "fetchedAtUtc": "2026-12-10T14:32:58.022Z",
+    "latestObservationUtc": "2026-12-10T13:36:00.000Z",
     "source": "USGS continuous API; WaterServices fallback",
     "sourceUrl": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?monitoring_location_id=USGS-01411390&parameter_code=72279",
     "method": "Local-calendar daily maxima; stored maxima retained on overlap; existing tide/trend calibration unchanged",
-    "observationsFetched": 1045
+    "observationsFetched": 857
   }
 }
