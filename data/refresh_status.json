@@ -2,13 +2,13 @@
   "schema": "shorelysafe-refresh-v1",
   "town": "Cape May",
   "product": "roads-at-risk",
-  "runAt": "2026-12-26T02:30:00.910526Z",
+  "runAt": "2026-12-26T08:27:49.655105Z",
   "repository": "hondrospj/Cape-May-Roads-at-Risk",
-  "runUrl": "https://github.com/hondrospj/Cape-May-Roads-at-Risk/actions/runs/51884146899",
+  "runUrl": "https://github.com/hondrospj/Cape-May-Roads-at-Risk/actions/runs/51921732578",
   "payloads": {
     "flood_stats.json": {
-      "sha256": "4f9c023171fb7ff486da01c8e3981ef5ba1635e0def51a7745c877ac279f1eef",
-      "bytes": 870566
+      "sha256": "f8d5dc258095dd194ae28c30a778c18c5e75785d663e9aa60958f16d592a7b88",
+      "bytes": 870703
     }
   },
   "gauge": "01411390",
@@ -16,9 +16,9 @@
   "datum": "NAVD88",
   "parameter": "72279",
   "source": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?monitoring_location_id=USGS-01411390&parameter_code=72279",
-  "latestObservation": "2026-12-26T02:18:00.000Z",
-  "archiveEndDate": "2026-12-25",
+  "latestObservation": "2026-12-26T08:12:00.000Z",
+  "archiveEndDate": "2026-12-26",
   "calibrationUnchanged": true,
-  "sourceUpdatedAt": "2026-12-26T02:29:48.337Z",
+  "sourceUpdatedAt": "2026-12-26T08:27:35.099Z",
   "validated": true
 }
